@@ -1,49 +1,124 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
-<head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>맑고 깊은 소고기 갈비탕 레시피</title>
-<style>
+ <head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'self' 'unsafe-inline' blob: https://cdn.tailwindcss.com/3.4.17 https://unpkg.com/lucide@1.43.0/dist/umd/ https://unpkg.com/leaflet@1.9.4/dist/ https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/ https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/ https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/ https://cdn.jsdelivr.net/npm/plotly.js-dist-min@2.32.0/ https://cdn.jsdelivr.net/npm/echarts@6.1.0/dist/ https://cdn.jsdelivr.net/npm/scrollama@3.2.0/build/ https://cdn.jsdelivr.net/npm/katex@0.18.2/dist/ https://cdn.jsdelivr.net/npm/mathjs@12.4.3/lib/browser/ https://cdn.jsdelivr.net/npm/three@0.160.0/build/ https://cdn.jsdelivr.net/npm/tone@14.9.17/build/ https://cdn.jsdelivr.net/npm/matter-js@0.19.0/build/ https://cdn.jsdelivr.net/npm/cannon-es@0.20.0/dist/ https://cdn.jsdelivr.net/npm/mermaid@11.17.2/dist/ https://cdn.jsdelivr.net/npm/cytoscape@3.34.3/dist/ https://unpkg.com/roughjs@4.6.6/bundled/;style-src 'self' 'unsafe-inline' https://fonts.googleapis.com/css https://fonts.googleapis.com/css2 https://cdn.jsdelivr.net/npm/katex@0.18.2/dist/ https://unpkg.com/leaflet@1.9.4/dist/ https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/ https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.46.0/dist/ https://cdn.jsdelivr.net/npm/iconoir@7.12.1/css/;img-src 'self' blob: data: https://unpkg.com/leaflet@1.9.4/dist/images/ https://cdn.jsdelivr.net/npm/heroicons@2.2.0/ https://lh3.googleusercontent.com https://contribution.usercontent.google.com https://lh3.google.com/rd-notebooklm/ https://lh3-dz.googleusercontent.com/notebooklm-qual/ https://lh3-dz.sandbox.google.com/rd-notebooklm-qual/ https://lh3-dy.googleusercontent.com/notebooklm/ https://lh3-dy.sandbox.google.com/rd-notebooklm/;font-src 'self' data: https://fonts.gstatic.com/s/ https://fonts.gstatic.com/l/ https://cdn.jsdelivr.net/npm/katex@0.18.2/dist/fonts/ https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/ https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.46.0/dist/fonts/ https://www.gstatic.com/external_hosted/katex/dist/fonts/;connect-src 'self' https://cdn.jsdelivr.net/npm/us-atlas@3.0.1/ https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/ https://cdn.jsdelivr.net/npm/plotly.js@2.32.0/dist/topojson/;frame-src 'none';media-src 'self' blob: data:;object-src 'none';base-uri 'none';form-action 'none';worker-src 'self' blob:">
+  <script>document.addEventListener('securitypolicyviolation',function(e){try{var u=e.blockedURI||'',s=e.sourceFile||'';if(!/^https?:/i.test(u)||/^(chrome|moz|safari|safari-web)-extension(:|$)/i.test(s)){return;}window.parent.postMessage({version:'1.0',action:'ResourceBlocked',payload:{uri:u,directive:e.effectiveDirective||''}},'*');}catch(_){}});</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>맑고 깊은 소고기 갈비탕 레시피</title>
+  <style>
 *{box-sizing:border-box}body{font-family:'Malgun Gothic','Apple SD Gothic Neo',sans-serif;background:#f7fafc;color:#2d3748;margin:0;line-height:1.7}.header{background:linear-gradient(135deg,#1a365d,#2c5282);color:#fff;text-align:center;padding:40px 20px}.header h1{margin:0 0 10px;font-size:26px}.header p{margin:0;color:#cbd5e0;font-size:14px}.container{max-width:900px;margin:30px auto;padding:0 20px 40px}h2{font-size:20px;color:#2c5282;border-left:4px solid #3182ce;padding-left:10px;margin-top:30px}.intro,.step,.tip{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px;margin-bottom:15px;box-shadow:0 2px 5px rgba(0,0,0,.04)}table{width:100%;border-collapse:collapse;background:#fff;margin-bottom:20px}th,td{border:1px solid #e2e8f0;padding:11px;text-align:left}th{background:#edf2f7;width:28%}.step-title{font-weight:bold;color:#2c5282;font-size:17px;margin-bottom:7px}.tip{border-left:4px solid #dd6b20;background:#fffaf0}.footer{text-align:center;padding:30px;font-size:13px;color:#a0aec0;border-top:1px solid #e2e8f0}
 /* 화면 옆에서 꺼내 쓰는 Q&A 메뉴 */
 .qna-tab{position:fixed;right:0;top:42%;z-index:1001;background:#3182ce;color:#fff;border:0;border-radius:12px 0 0 12px;padding:14px 9px;writing-mode:vertical-rl;font-size:14px;font-weight:bold;box-shadow:0 4px 14px rgba(0,0,0,.2);cursor:pointer;transition:right .25s}.qna-tab:active{transform:scale(.97)}
 .qna-panel{position:fixed;top:0;right:-390px;width:min(390px,92vw);height:100dvh;background:#fff;z-index:1000;box-shadow:-8px 0 28px rgba(15,23,42,.2);transition:right .28s ease;display:flex;flex-direction:column}.qna-panel.open{right:0}.qna-overlay{position:fixed;inset:0;background:rgba(15,23,42,.28);z-index:999;display:none}.qna-overlay.show{display:block}.qna-panel-head{display:flex;align-items:center;justify-content:space-between;padding:18px 16px;border-bottom:1px solid #e2e8f0;background:#f8fafc}.qna-panel-head strong{font-size:18px}.qna-close{background:#edf2f7;color:#4a5568;padding:8px 12px}.qna-body{padding:16px;overflow:auto;flex:1}.qna-note{color:#718096;font-size:13px;margin:0 0 14px}.qna-form{background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;padding:14px;margin-bottom:18px}.qna-form input,.qna-form textarea{width:100%;border:1px solid #cbd5e0;border-radius:8px;padding:11px;font:inherit;margin-bottom:9px}.qna-form textarea{min-height:90px;resize:vertical}.qna-actions{display:flex;justify-content:flex-end;gap:8px}button{border:0;border-radius:8px;padding:10px 15px;font-weight:bold;cursor:pointer}.primary{background:#3182ce;color:#fff}.secondary{background:#edf2f7;color:#4a5568}.question{border-bottom:1px solid #e2e8f0;padding:14px 0}.question-title{font-weight:bold}.question-date{color:#a0aec0;font-size:11px;margin-top:3px}.empty{color:#a0aec0;font-size:13px;padding:8px 0}.qna-open-btn{width:100%;margin-bottom:14px}
 @media(max-width:600px){.container{padding:0 14px 30px}.header{padding:34px 16px}.header h1{font-size:23px}.qna-tab{top:45%;padding:13px 8px}.qna-panel{width:88vw}}
 </style>
-</head>
-<body>
-<div class="header"><h1>🥩 맑고 깊은 소고기 갈비탕</h1><p>핏물을 빼 푹 우려낸 맑고 진한 소갈비 육수에 불린 당면과 대파를 곁들인 깊은 맛의 집밥 갈비탕</p></div>
-<div class="container">
-<div class="intro"><strong>🍲 기준량: 3~4인분</strong><br>잡내 없이 맑고 진한 국물 맛을 내는 집밥 갈비탕 레시피입니다. 푹 끓여낸 야들야들한 소갈비와 무, 당면을 더해 든든하게 즐겨보세요.</div>
-<h2>🥩 재료</h2><table><tr><th>주재료</th><td>소갈비 (찜·탕용) 1.2kg</td></tr><tr><th>채소</th><td>무 250~300g, 양파 1/2개, 대파 2대, 마늘 10쪽</td></tr><tr><th>선택 재료</th><td>불린 당면 100g, 계란지단</td></tr><tr><th>육수</th><td>물 약 2.5~3L, 통후추 1작은술, 청주 또는 맛술 3큰술</td></tr></table>
-<h2>🌶️ 양념</h2><table><tr><th>국간장</th><td>2큰술</td></tr><tr><th>다진 마늘</th><td>1큰술</td></tr><tr><th>간 조절</th><td>소금 약간, 후추 약간</td></tr></table>
-<h2>👨‍🍳 만드는 순서</h2>
-<div class="step"><div class="step-title">1. 핏물 빼기</div>소갈비를 찬물에 2~3시간 이상 담가 핏물을 빼며, 중간에 물을 2~3번 갈아줍니다.</div>
-<div class="step"><div class="step-title">2. 초벌 삶기 및 세척</div>갈비가 잠길 정도의 물에 청주 3큰술을 넣고 센 불에서 5~10분 끓인 후, 갈비만 건져 찬물에 헹궈 불순물과 기름을 제거합니다.</div>
-<div class="step"><div class="step-title">3. 육수 끓이기</div>새 물(약 2.5~3L)에 갈비, 무, 양파, 대파(초록 잎·뿌리), 통마늘, 통후추를 넣고 끓어오르면 중약불로 줄여 1시간~1시간 30분간 푹 끓입니다.</div>
-<div class="step"><div class="step-title">4. 기름 걷기 & 건더기 손질</div>중간중간 뜨는 거품과 기름을 걷어내고, 익은 무와 고기는 건져 한입 크기로 썹니다.</div>
-<div class="step"><div class="step-title">5. 간 맞추기</div>맑아진 육수에 국간장 2큰술, 다진 마늘 1큰술, 소금으로 간을 맞춥니다.</div>
-<div class="step"><div class="step-title">6. 당면과 마무리</div>그릇에 불린 당면, 갈비, 무를 담고 뜨거운 육수를 부은 뒤 어슷 썬 대파와 후추, 계란지단을 올려 완성합니다.</div>
-<div class="tip"><strong>💡 맛있게 만드는 핵심 팁</strong><br>• 핏물을 충분히 빼야 국물이 누린내 없이 맑고 깨끗하게 우러납니다.<br>• 초벌 삶은 갈비는 찬물에 깨끗이 씻어 뼈 가장자리의 핏덩이와 불순물을 제거하는 것이 깔끔한 국물의 비결입니다.<br>• 끓이는 중간중간 위로 뜨는 기름과 거품을 부지런히 걷어내면 맑은 국물을 유지할 수 있습니다.<br>• 식힌 육수를 냉장고에 보관했다가 위에 하얗게 굳은 기름을 떠내면 훨씬 더 담백한 갈비탕이 됩니다.</div>
-</div>
-<div class="footer">My Recipe Collection &copy; GitHub Pages Archive</div>
-<button class="qna-tab" onclick="openQna()">💬 Q&amp;A</button>
-<div id="qnaOverlay" class="qna-overlay" onclick="closeQna()"></div>
-<aside id="qnaPanel" class="qna-panel" aria-label="레시피 Q&A">
-<div class="qna-panel-head"><strong>💬 이 레시피 Q&amp;A</strong><button class="qna-close" onclick="closeQna()">닫기</button></div>
-<div class="qna-body"><p class="qna-note">요리 중 궁금한 점이 생기면 여기서 바로 확인하거나 질문을 등록하세요.</p><button class="primary qna-open-btn" onclick="toggleQnaForm()">＋ 질문 등록</button><div id="qnaForm" class="qna-form" style="display:none"><input id="qnaName" maxlength="30" placeholder="이름 (선택)"><textarea id="qnaText" maxlength="500" placeholder="궁금한 점을 적어주세요."></textarea><div class="qna-actions"><button class="secondary" onclick="toggleQnaForm()">취소</button><button class="primary" onclick="addQuestion()">등록하기</button></div></div><div id="qnaList"></div></div>
-</aside>
-<script>
-const QNA_KEY='my-recipes-qna-galbitang';
-function getQuestions(){try{return JSON.parse(localStorage.getItem(QNA_KEY)||'[]')}catch(e){return[]}}
-function saveQuestions(x){localStorage.setItem(QNA_KEY,JSON.stringify(x))}
-function openQna(){document.getElementById('qnaPanel').classList.add('open');document.getElementById('qnaOverlay').classList.add('show');renderQuestions()}
-function closeQna(){document.getElementById('qnaPanel').classList.remove('open');document.getElementById('qnaOverlay').classList.remove('show')}
-function toggleQnaForm(){const f=document.getElementById('qnaForm');f.style.display=f.style.display==='none'?'block':'none';if(f.style.display==='block')document.getElementById('qnaText').focus()}
-function addQuestion(){const text=document.getElementById('qnaText').value.trim(),name=document.getElementById('qnaName').value.trim()||'익명';if(!text){alert('질문 내용을 입력해주세요.');return}const x=getQuestions();x.unshift({name,text,date:new Date().toLocaleString('ko-KR')});saveQuestions(x);document.getElementById('qnaText').value='';document.getElementById('qnaName').value='';toggleQnaForm();renderQuestions()}
-function esc(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-function renderQuestions(){const list=document.getElementById('qnaList'),x=getQuestions();if(!x.length){list.innerHTML='<div class="empty">아직 등록된 질문이 없습니다. 요리하다 궁금한 점을 첫 질문으로 남겨보세요.</div>';return}list.innerHTML=x.map(q=>`<div class="question"><div class="question-title">❓ ${esc(q.text)}</div><div class="question-date">${esc(q.name)} · ${esc(q.date)}</div></div>`).join('')}
-renderQuestions();
-let touchStartX=0;document.addEventListener('touchstart',e=>{touchStartX=e.changedTouches.screenX},{passive:true});document.addEventListener('touchend',e=>{const x=e.changedTouches.screenX,d=x-touchStartX;if(Math.abs(d)>70&&touchStartX>window.innerWidth-70&&d<0)openQna();else if(Math.abs(d)>70&&d>0&&document.getElementById('qnaPanel').classList.contains('open'))closeQna()},{passive:true});
-</script>
-</body></html>
+ </head>
+ <body>
+  <div class="header">
+   <h1>🥩 맑고 깊은 소고기 갈비탕</h1>
+   <p>핏물을 빼 푹 우려낸 맑고 진한 소갈비 육수에 불린 당면과 대파를 곁들인 깊은 맛의 집밥 갈비탕</p>
+  </div>
+  <div class="container">
+   <div class="intro">
+    <strong>🍲 기준량: 3~4인분</strong>
+    <br>
+    잡내 없이 맑고 진한 국물 맛을 내는 집밥 갈비탕 레시피입니다. 푹 끓여낸 야들야들한 소갈비와 무, 당면을 더해 든든하게 즐겨보세요.
+   </div>
+   <h2>🥩 재료</h2>
+   <table>
+    <tbody>
+     <tr>
+      <th>주재료</th>
+      <td>소갈비 (찜·탕용) 1.2kg</td>
+     </tr>
+     <tr>
+      <th>채소</th>
+      <td>무 250~300g, 양파 1/2개, 대파 2대, 마늘 10쪽</td>
+     </tr>
+     <tr>
+      <th>선택 재료</th>
+      <td>불린 당면 100g, 계란지단</td>
+     </tr>
+     <tr>
+      <th>육수</th>
+      <td>물 약 2.5~3L, 통후추 1작은술, 청주 또는 맛술 3큰술</td>
+     </tr>
+    </tbody>
+   </table>
+   <h2>🌶️ 양념</h2>
+   <table>
+    <tbody>
+     <tr>
+      <th>국간장</th>
+      <td>2큰술</td>
+     </tr>
+     <tr>
+      <th>다진 마늘</th>
+      <td>1큰술</td>
+     </tr>
+     <tr>
+      <th>간 조절</th>
+      <td>소금 약간, 후추 약간</td>
+     </tr>
+    </tbody>
+   </table>
+   <h2>👨‍🍳 만드는 순서</h2>
+   <div class="step">
+    <div class="step-title">1. 핏물 빼기</div>
+    소갈비를 찬물에 2~3시간 이상 담가 핏물을 빼며, 중간에 물을 2~3번 갈아줍니다.
+   </div>
+   <div class="step">
+    <div class="step-title">2. 초벌 삶기 및 세척</div>
+    갈비가 잠길 정도의 물에 청주 3큰술을 넣고 센 불에서 5~10분 끓인 후, 갈비만 건져 찬물에 헹궈 불순물과 기름을 제거합니다.
+   </div>
+   <div class="step">
+    <div class="step-title">3. 육수 끓이기</div>
+    새 물(약 2.5~3L)에 갈비, 무, 양파, 대파(초록 잎·뿌리), 통마늘, 통후추를 넣고 끓어오르면 중약불로 줄여 1시간~1시간 30분간 푹 끓입니다.
+   </div>
+   <div class="step">
+    <div class="step-title">4. 기름 걷기 &amp; 건더기 손질</div>
+    중간중간 뜨는 거품과 기름을 걷어내고, 익은 무와 고기는 건져 한입 크기로 썹니다.
+   </div>
+   <div class="step">
+    <div class="step-title">5. 간 맞추기</div>
+    맑아진 육수에 국간장 2큰술, 다진 마늘 1큰술, 소금으로 간을 맞춥니다.
+   </div>
+   <div class="step">
+    <div class="step-title">6. 당면과 마무리</div>
+    그릇에 불린 당면, 갈비, 무를 담고 뜨거운 육수를 부은 뒤 어슷 썬 대파와 후추, 계란지단을 올려 완성합니다.
+   </div>
+   <div class="tip">
+    <strong>💡 맛있게 만드는 핵심 팁</strong>
+    <br>
+    • 핏물을 충분히 빼야 국물이 누린내 없이 맑고 깨끗하게 우러납니다.
+    <br>
+    • 초벌 삶은 갈비는 찬물에 깨끗이 씻어 뼈 가장자리의 핏덩이와 불순물을 제거하는 것이 깔끔한 국물의 비결입니다.
+    <br>
+    • 끓이는 중간중간 위로 뜨는 기름과 거품을 부지런히 걷어내면 맑은 국물을 유지할 수 있습니다.
+    <br>
+    • 식힌 육수를 냉장고에 보관했다가 위에 하얗게 굳은 기름을 떠내면 훨씬 더 담백한 갈비탕이 됩니다.
+   </div>
+  </div>
+  <div class="footer">My Recipe Collection © GitHub Pages Archive</div>
+  <button class="qna-tab" onclick="openQna()">💬 Q&amp;A</button>
+  <div id="qnaOverlay" class="qna-overlay" onclick="closeQna()"></div>
+  <aside id="qnaPanel" class="qna-panel" aria-label="레시피 Q&amp;A">
+   <div class="qna-panel-head">
+    <strong>💬 이 레시피 Q&amp;A</strong><button class="qna-close" onclick="closeQna()">닫기</button>
+   </div>
+   <div class="qna-body">
+    <p class="qna-note">요리 중 궁금한 점이 생기면 여기서 바로 확인하거나 질문을 등록하세요.</p>
+    <button class="primary qna-open-btn" onclick="toggleQnaForm()">＋ 질문 등록</button>
+    <div id="qnaForm" class="qna-form" style="display:none">
+     <input id="qnaName" maxlength="30" placeholder="이름 (선택)"><textarea id="qnaText" maxlength="500" placeholder="궁금한 점을 적어주세요."></textarea>
+     <div class="qna-actions">
+      <button class="secondary" onclick="toggleQnaForm()">취소</button><button class="primary" onclick="addQuestion()">등록하기</button>
+     </div>
+    </div>
+    <div id="qnaList"></div>
+   </div>
+  </aside>
+  <script type="module" src="./qna.js?v=20261001-5"></script>
+ </body>
+</html>
