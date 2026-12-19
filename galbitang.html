@@ -8,7 +8,7 @@
   <title>맑고 깊은 소고기 갈비탕 레시피</title>
   <style>
 *{box-sizing:border-box}body{font-family:'Malgun Gothic','Apple SD Gothic Neo',sans-serif;background:#f7fafc;color:#2d3748;margin:0;line-height:1.7}.header{background:linear-gradient(135deg,#1a365d,#2c5282);color:#fff;text-align:center;padding:40px 20px}.header h1{margin:0 0 10px;font-size:26px}.header p{margin:0;color:#cbd5e0;font-size:14px}.container{max-width:900px;margin:30px auto;padding:0 20px 40px}h2{font-size:20px;color:#2c5282;border-left:4px solid #3182ce;padding-left:10px;margin-top:30px}.intro,.step,.tip{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px;margin-bottom:15px;box-shadow:0 2px 5px rgba(0,0,0,.04)}table{width:100%;border-collapse:collapse;background:#fff;margin-bottom:20px}th,td{border:1px solid #e2e8f0;padding:11px;text-align:left}th{background:#edf2f7;width:28%}.step-title{font-weight:bold;color:#2c5282;font-size:17px;margin-bottom:7px}.tip{border-left:4px solid #dd6b20;background:#fffaf0}.footer{text-align:center;padding:30px;font-size:13px;color:#a0aec0;border-top:1px solid #e2e8f0}
-/* 화면 옆에서 꺼내 쓰는 Q&A 메뉴 */
+/* 화면 옆에서 꺼내 쓰는 Q&A 메뉴 (qna.js가 동적 생성하거나 조작함) */
 .qna-tab{position:fixed;right:0;top:42%;z-index:1001;background:#3182ce;color:#fff;border:0;border-radius:12px 0 0 12px;padding:14px 9px;writing-mode:vertical-rl;font-size:14px;font-weight:bold;box-shadow:0 4px 14px rgba(0,0,0,.2);cursor:pointer;transition:right .25s}.qna-tab:active{transform:scale(.97)}
 .qna-panel{position:fixed;top:0;right:-390px;width:min(390px,92vw);height:100dvh;background:#fff;z-index:1000;box-shadow:-8px 0 28px rgba(15,23,42,.2);transition:right .28s ease;display:flex;flex-direction:column}.qna-panel.open{right:0}.qna-overlay{position:fixed;inset:0;background:rgba(15,23,42,.28);z-index:999;display:none}.qna-overlay.show{display:block}.qna-panel-head{display:flex;align-items:center;justify-content:space-between;padding:18px 16px;border-bottom:1px solid #e2e8f0;background:#f8fafc}.qna-panel-head strong{font-size:18px}.qna-close{background:#edf2f7;color:#4a5568;padding:8px 12px}.qna-body{padding:16px;overflow:auto;flex:1}.qna-note{color:#718096;font-size:13px;margin:0 0 14px}.qna-form{background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;padding:14px;margin-bottom:18px}.qna-form input,.qna-form textarea{width:100%;border:1px solid #cbd5e0;border-radius:8px;padding:11px;font:inherit;margin-bottom:9px}.qna-form textarea{min-height:90px;resize:vertical}.qna-actions{display:flex;justify-content:flex-end;gap:8px}button{border:0;border-radius:8px;padding:10px 15px;font-weight:bold;cursor:pointer}.primary{background:#3182ce;color:#fff}.secondary{background:#edf2f7;color:#4a5568}.question{border-bottom:1px solid #e2e8f0;padding:14px 0}.question-title{font-weight:bold}.question-date{color:#a0aec0;font-size:11px;margin-top:3px}.empty{color:#a0aec0;font-size:13px;padding:8px 0}.qna-open-btn{width:100%;margin-bottom:14px}
 @media(max-width:600px){.container{padding:0 14px 30px}.header{padding:34px 16px}.header h1{font-size:23px}.qna-tab{top:45%;padding:13px 8px}.qna-panel{width:88vw}}
@@ -101,6 +101,7 @@
    </div>
   </div>
   <div class="footer">My Recipe Collection © GitHub Pages Archive</div>
+  <!-- 공통 Q&A 모듈만 연결 (qna.js가 UI와 관리자 기능을 동적으로 생성) -->
   <script type="module" src="./qna.js?v=20261001-5"></script>
  </body>
 </html>
