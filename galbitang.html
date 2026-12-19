@@ -101,37 +101,6 @@
    </div>
   </div>
   <div class="footer">My Recipe Collection © GitHub Pages Archive</div>
-  <button class="qna-tab" onclick="openQna()">💬 Q&amp;A</button>
-  <div id="qnaOverlay" class="qna-overlay" onclick="closeQna()"></div>
-  <aside id="qnaPanel" class="qna-panel" aria-label="레시피 Q&amp;A">
-   <div class="qna-panel-head">
-    <strong>💬 이 레시피 Q&amp;A</strong><button class="qna-close" onclick="closeQna()">닫기</button>
-   </div>
-   <div class="qna-body">
-    <p class="qna-note">요리 중 궁금한 점이 생기면 여기서 바로 확인하거나 질문을 등록하세요.</p>
-    <button class="primary qna-open-btn" onclick="toggleQnaForm()">＋ 질문 등록</button>
-    <div id="qnaForm" class="qna-form" style="display:none">
-     <input id="qnaName" maxlength="30" placeholder="이름 (선택)"><textarea id="qnaText" maxlength="500" placeholder="궁금한 점을 적어주세요."></textarea>
-     <div class="qna-actions">
-      <button class="secondary" onclick="toggleQnaForm()">취소</button><button class="primary" onclick="addQuestion()">등록하기</button>
-     </div>
-    </div>
-    <div id="qnaList"></div>
-   </div>
-  </aside>
-  <script>
-const QNA_KEY='my-recipes-qna-galbitang';
-function getQuestions(){try{return JSON.parse(localStorage.getItem(QNA_KEY)||'[]')}catch(e){return[]}}
-function saveQuestions(x){localStorage.setItem(QNA_KEY,JSON.stringify(x))}
-function openQna(){const p=document.getElementById('qnaPanel'),o=document.getElementById('qnaOverlay');if(p)p.classList.add('open');if(o)o.classList.add('show');if(typeof renderQuestions==='function')renderQuestions()}
-function closeQna(){const p=document.getElementById('qnaPanel'),o=document.getElementById('qnaOverlay');if(p)p.classList.remove('open');if(o)o.classList.remove('show')}
-function toggleQnaForm(){const f=document.getElementById('qnaForm');if(!f)return;f.style.display=f.style.display==='none'?'block':'none';if(f.style.display==='block'){const t=document.getElementById('qnaText');if(t)t.focus()}}
-function addQuestion(){const t=document.getElementById('qnaText'),n=document.getElementById('qnaName');if(!t)return;const text=t.value.trim(),name=(n&&n.value.trim())||'익명';if(!text){alert('질문 내용을 입력해주세요.');return}const x=getQuestions();x.unshift({name,text,date:new Date().toLocaleString('ko-KR')});saveQuestions(x);t.value='';if(n)n.value='';toggleQnaForm();renderQuestions()}
-function esc(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-function renderQuestions(){const list=document.getElementById('qnaList');if(!list)return;const x=getQuestions();if(!x.length){list.innerHTML='<div class="empty">아직 등록된 질문이 없습니다. 요리하다 궁금한 점을 첫 질문으로 남겨보세요.</div>';return}list.innerHTML=x.map(q=>`<div class="question"><div class="question-title">❓ ${esc(q.text)}</div><div class="question-date">${esc(q.name)} · ${esc(q.date)}</div></div>`).join('')}
-renderQuestions();
-let touchStartX=0;document.addEventListener('touchstart',e=>{if(e.changedTouches&&e.changedTouches.length>0){touchStartX=e.changedTouches[0].screenX}},{passive:true});document.addEventListener('touchend',e=>{if(!e.changedTouches||e.changedTouches.length===0)return;const x=e.changedTouches[0].screenX,d=x-touchStartX;if(Math.abs(d)>70&&touchStartX>window.innerWidth-70&&d<0)openQna();else if(Math.abs(d)>70&&d>0&&document.getElementById('qnaPanel')?.classList.contains('open'))closeQna()},{passive:true});
-</script>
   <script type="module" src="./qna.js?v=20261001-5"></script>
  </body>
 </html>
