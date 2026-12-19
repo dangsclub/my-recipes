@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>맑고 깊은 소고기 갈비탕 - 나만의 레시피 북</title>
+  <style>
+    :root {
+      --primary-color: #333333;
+      --accent-color: #d97706;
+      --bg-color: #f9fafb;
+      --card-bg: #ffffff;
+      --border-color: #e5e7eb;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg-color);
+      color: var(--primary-color);
+      margin: 0;
+      padding: 20px;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 768px;
+      margin: 0 auto;
+      background: var(--card-bg);
+      padding: 32px;
+      border-radius: 12px;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    }
+    .back-link {
+      display: inline-block;
+      margin-bottom: 20px;
+      color: #6b7280;
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+    .back-link:hover {
+      color: var(--accent-color);
+    }
+    .tag {
+      display: inline-block;
+      background-color: #fef3c7;
+      color: #92400e;
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 20px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: 1.8rem;
+      margin-top: 0;
+      margin-bottom: 8px;
+    }
+    .meta-info {
+      color: #6b7280;
+      font-size: 0.9rem;
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 16px;
+      margin-bottom: 24px;
+    }
+    h2 {
+      font-size: 1.3rem;
+      border-left: 4px solid var(--accent-color);
+      padding-left: 10px;
+      margin-top: 32px;
+      margin-bottom: 16px;
+    }
+    .ingredients-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+      background-color: #f3f4f6;
+      padding: 20px;
+      border-radius: 8px;
+    }
+    .ingredients-grid ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+    .ingredients-grid li {
+      margin-bottom: 6px;
+    }
+    .step-list {
+      list-style: none;
+      padding: 0;
+    }
+    .step-item {
+      display: flex;
+      gap: 16px;
+      margin-bottom: 20px;
+      align-items: flex-start;
+    }
+    .step-number {
+      background-color: var(--accent-color);
+      color: white;
+      font-weight: bold;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 0.9rem;
+    }
+    .step-text {
+      flex-grow: 1;
+      padding-top: 2px;
+    }
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      color: #9ca3af;
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <a href="index.html" class="back-link">← 레시피 북으로 돌아가기</a>
+  
+  <div>
+    <span class="tag">🥩 소고기 · 국물</span>
+    <h1>맑고 깊은 소고기 갈비탕 🍲</h1>
+    <div class="meta-info">
+      ⏱️ 조리 시간: 약 2시간 30분 | 👥 분량: 3~4인분 | 💡 난이도: 중
+    </div>
+  </div>
+
+  <p>잡내 없이 맑고 진한 국물 맛을 내는 집밥 갈비탕 레시피입니다. 푹 끓여낸 야들야들한 소갈비와 무, 당면을 더해 든든하게 즐겨보세요.</p>
+
+  <h2>🛒 주요 재료</h2>
+  <div class="ingredients-grid">
+    <div>
+      <strong>[주재료 & 향신채소]</strong>
+      <ul>
+        <li>소갈비 (찜·탕용): 1.2kg</li>
+        <li>무: 250~300g (두툼하게 썰기)</li>
+        <li>양파: 1/2개</li>
+        <li>대파: 2대 (육수용 뿌리/잎, 어슷썰기용 흰대)</li>
+        <li>마늘: 10쪽 (육수용 6쪽, 다진 마늘 1큰술)</li>
+      </ul>
+    </div>
+    <div>
+      <strong>[양념 & 선택 고명]</strong>
+      <ul>
+        <li>청주 또는 맛술: 3큰술</li>
+        <li>통후추: 1작은술</li>
+        <li>국간장: 2큰술</li>
+        <li>소금, 후추: 약간</li>
+        <li>선택 고명: 불린 당면 100g, 계란지단</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>🍳 조리 순서</h2>
+  <ol class="step-list">
+    <li class="step-item">
+      <div class="step-number">1</div>
+      <div class="step-text"><strong>핏물 빼기</strong>: 소갈비를 찬물에 2~3시간 이상 담가 핏물을 빼며, 중간에 물을 2~3번 갈아줍니다.</div>
+    </li>
+    <li class="step-item">
+      <div class="step-number">2</div>
+      <div class="step-text"><strong>초벌 삶기 및 세척</strong>: 갈비가 잠길 정도의 물에 청주 3큰술을 넣고 센 불에서 5~10분 끓인 후, 갈비만 건져 찬물에 헹궈 불순물과 기름을 제거합니다.</div>
+    </li>
+    <li class="step-item">
+      <div class="step-number">3</div>
+      <div class="step-text"><strong>육수 끓이기</strong>: 새 물(약 2.5~3L)에 갈비, 무, 양파, 대파(초록 잎·뿌리), 통마늘, 통후추를 넣고 끓어오르면 중약불로 줄여 1시간~1시간 30분간 푹 끓입니다.</div>
+    </li>
+    <li class="step-item">
+      <div class="step-number">4</div>
+      <div class="step-text"><strong>기름 걷기 & 건더기 손질</strong>: 중간중간 뜨는 거품과 기름을 걷어내고, 익은 무와 고기는 건져 한입 크기로 썹니다.</div>
+    </li>
+    <li class="step-item">
+      <div class="step-number">5</div>
+      <div class="step-text"><strong>간 맞추기</strong>: 맑아진 육수에 국간장 2큰술, 다진 마늘 1큰술, 소금으로 간을 맞춥니다.</div>
+    </li>
+    <li class="step-item">
+      <div class="step-number">6</div>
+      <div class="step-text"><strong>마무리</strong>: 그릇에 불린 당면, 갈비, 무를 담고 뜨거운 육수를 부은 뒤 어슷 썬 대파와 후추, 계란지단을 올려 완성합니다.</div>
+    </li>
+  </ol>
+
+  <footer>
+    My Recipe Collection · GitHub Pages
+  </footer>
+</div>
+
+</body>
+</html>
