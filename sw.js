@@ -1,5 +1,5 @@
 const CACHE_NAME='my-recipes-qna-v7';
-const RECIPE_PAGES=['haemul-jiri.html','jokbal.html','ori-tang.html','yukgaejang.html','sikhye.html','dongtae-tang.html','kodari-jjim.html','cocktail.html'];
+const RECIPE_PAGES=['haemul-jiri.html','jokbal.html','ori-tang.html','yukgaejang.html','sikhye.html','dongtae-tang.html','kodari-jjim.html','cocktail.html', 'galbitang.html'];
 self.addEventListener('install',event=>self.skipWaiting());
 self.addEventListener('activate',event=>event.waitUntil(self.clients.claim()));
 self.addEventListener('fetch',event=>{
