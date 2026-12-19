@@ -84,5 +84,6 @@
     document.addEventListener('touchstart', function(e) { startX = e.touches[0].clientX; });
     document.addEventListener('touchend', function(e) { let endX = e.changedTouches[0].clientX; if (startX - endX > 50) nextPage(); else if (endX - startX > 50) prevPage(); });
   </script>
+  <script type="module" src="./qna.js?v=20261219-1"></script>
 </body>
 </html>
